@@ -168,5 +168,4 @@ export class AudioManager {
     const soundKey = this.isMobile ? 'PAPER_ABOUT_DOWN_MOBILE' : 'PAPER_ABOUT_DOWN';
     return this.playSound(soundKey);
   }
-
 }
