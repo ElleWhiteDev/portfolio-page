@@ -11,6 +11,12 @@ http {
   sendfile      on;
   keepalive_timeout 65;
 
+  gzip on;
+  gzip_vary on;
+  gzip_proxied any; # Heroku's router adds a Via header, which disables gzip by default
+  gzip_min_length 1024;
+  gzip_types text/css text/javascript application/javascript application/json image/svg+xml font/ttf application/x-font-ttf;
+
   server {
     listen <%= ENV["PORT"] %>;
     server_name _;
@@ -18,7 +24,15 @@ http {
     index index.html;
 
     location / {
+      # Always revalidate HTML, CSS and JS so deploys show up immediately
+      add_header Cache-Control "no-cache";
       try_files $uri $uri/ /index.html;
+    }
+
+    # Rename a file when its content changes, or returning visitors keep the old one
+    location ~* \.(png|jpe?g|webp|svg|woff|ttf|eot|mp3)$ {
+      add_header Cache-Control "public, max-age=2592000";
+      try_files $uri /index.html;
     }
   }
 }

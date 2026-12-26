@@ -110,13 +110,12 @@ export class UIManager {
   }
 
   /**
-   * Initializes page loader
+   * Dismisses the page loader. Runs once the DOM and styles are ready rather
+   * than on window load, so images in hidden panels never hold up the page.
    */
   initializeLoader() {
-    window.addEventListener('load', () => {
-      addClass(document.body, CONFIG.CLASSES.LOADED);
-      addClass(document.body, CONFIG.CLASSES.SOUND);
-    });
+    addClass(document.body, CONFIG.CLASSES.LOADED);
+    addClass(document.body, CONFIG.CLASSES.SOUND);
   }
 
   /**

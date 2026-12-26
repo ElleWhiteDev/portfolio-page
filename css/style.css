@@ -1860,6 +1860,8 @@ body.dark {
 .portfolio-items .details .gallery-stage {
 	flex-shrink: 0;
 	overflow: hidden;
+	background: #1b1b1f;
+	touch-action: pan-y pinch-zoom;
 	height: 400px;
 	width: 800px;
 	max-width: 100%;
@@ -1887,10 +1889,10 @@ body.dark {
 .portfolio-items .details .heading > div:before {
 	position: absolute;
 	content: "";
-	width: 360px;
-	height: 440px;
-	right: 20px;
-	top: 0;
+	width: 460px;
+	height: 150%;
+	right: -80px;
+	top: -25%;
 	transform: rotate(11deg);
 	border-left: 15px solid #fff;
 }
@@ -1957,31 +1959,7 @@ body.dark {
 
 /* Project Gallery */
 
-.gallery-track {
-	display: flex;
-	height: 100%;
-	overflow-x: auto;
-	overscroll-behavior-x: contain;
-	scroll-snap-type: x mandatory;
-	scrollbar-width: none;
-}
-
-.gallery-track::-webkit-scrollbar {
-	display: none;
-}
-
 .gallery-slide {
-	flex: 0 0 100%;
-	height: 100%;
-	padding: 0;
-	border: 0;
-	background: #1b1b1f;
-	cursor: zoom-in;
-	scroll-snap-align: start;
-	scroll-snap-stop: always;
-}
-
-.gallery-slide img {
 	display: block;
 	width: 100%;
 	height: 100%;
@@ -1989,8 +1967,17 @@ body.dark {
 	object-position: top;
 }
 
-.gallery-slide.is-portrait img {
+.gallery-slide[hidden] {
+	display: none;
+}
+
+.gallery-slide.is-portrait {
 	object-fit: contain;
+}
+
+/* The hero grows for tall phone screenshots so they stay readable */
+.portfolio-items .details .gallery-stage.is-portrait {
+	height: min(640px, 75vh);
 }
 
 .gallery-controls {
@@ -2040,8 +2027,7 @@ body.dark {
 }
 
 .gallery-prev,
-.gallery-next,
-.gallery-viewer button {
+.gallery-next {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -2058,83 +2044,22 @@ body.dark {
 }
 
 .gallery-prev:hover,
-.gallery-next:hover,
-.gallery-viewer button:hover {
+.gallery-next:hover {
 	background: #f69838;
 	color: #0d0d0d;
 }
 
-.gallery-slide:focus-visible,
 .gallery-thumb:focus-visible,
 .gallery-prev:focus-visible,
-.gallery-next:focus-visible,
-.gallery-viewer button:focus-visible {
+.gallery-next:focus-visible {
 	outline: 3px solid #feb2a6;
 	outline-offset: 2px;
-}
-
-.gallery-slide:focus-visible {
-	outline-offset: -3px;
 }
 
 .gallery-caption {
 	margin: 0 0 0 8px;
 	color: #efe2db;
 	font-size: 15px;
-}
-
-.gallery-viewer {
-	width: 100vw;
-	height: 100vh;
-	height: 100dvh;
-	max-width: none;
-	max-height: none;
-	padding: 0;
-	border: 0;
-	background: rgba(0, 0, 0, 0.92);
-}
-
-.gallery-viewer .viewer-image {
-	position: absolute;
-	inset: 0;
-	margin: auto;
-	max-width: calc(100% - 140px);
-	max-height: calc(100% - 140px);
-	border-radius: 10px;
-}
-
-.gallery-viewer button {
-	position: absolute;
-	z-index: 1;
-}
-
-.gallery-viewer .viewer-close {
-	top: 14px;
-	right: 14px;
-}
-
-.gallery-viewer .viewer-prev,
-.gallery-viewer .viewer-next {
-	top: calc(50% - 22px);
-}
-
-.gallery-viewer .viewer-prev {
-	left: 14px;
-}
-
-.gallery-viewer .viewer-next {
-	right: 14px;
-}
-
-.gallery-viewer .viewer-caption {
-	position: absolute;
-	bottom: 18px;
-	left: 0;
-	width: 100%;
-	margin: 0;
-	color: #fff;
-	font-size: 15px;
-	text-align: center;
 }
 
 .project-links {
@@ -2694,6 +2619,17 @@ body.dark {
 /* [ RESPONSIVE DESIGN ] */
 /*================================================== */
 
+@media (min-width: 1151px) {
+	.portfolio-items .details .heading {
+		border-bottom-right-radius: 20px;
+	}
+
+	/* The skin colors both this box and the slanted shape; only the shape should show */
+	.portfolio-items .single-project-item .details .heading > div {
+		background: none;
+	}
+}
+
 @media (min-width: 990px) {
 	.home .call-to-actions {
 		position: absolute;
@@ -2732,7 +2668,7 @@ body.dark {
 	}
 
 	.portfolio-items .details .heading > div:before {
-		right: -30px;
+		right: -130px;
 	}
 
 	.portfolio-items .details .heading > div h2 {
@@ -3272,8 +3208,6 @@ body.dark {
 
 	.portfolio-items .details .gallery-stage {
 		height: auto;
-		aspect-ratio: 5 / 4;
-		max-height: 380px;
 		width: calc(100% - 40px);
 		max-width: calc(100% - 40px);
 		margin: 0 20px;
@@ -3427,9 +3361,10 @@ body.dark {
 		-ms-hyphens: auto;
 	}
 
-	.gallery-slide img {
-		object-fit: contain;
-		object-position: center;
+	/* Leave room for the thumbnails below the hero */
+	.portfolio-items .details .gallery-stage.is-portrait {
+		height: clamp(300px, calc(100vh - 230px), 640px);
+		height: clamp(300px, calc(100svh - 230px), 640px);
 	}
 
 	.gallery-controls {
@@ -3457,21 +3392,6 @@ body.dark {
 		width: 100%;
 		margin: 0;
 		text-align: center;
-	}
-
-	.gallery-viewer .viewer-image {
-		max-width: calc(100% - 24px);
-	}
-
-	.gallery-viewer .viewer-prev,
-	.gallery-viewer .viewer-next {
-		top: auto;
-		bottom: 10px;
-	}
-
-	.gallery-viewer .viewer-caption {
-		padding: 0 70px;
-		box-sizing: border-box;
 	}
 
 	/* Ensure buttons don't overflow */

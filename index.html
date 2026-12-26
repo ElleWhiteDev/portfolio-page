@@ -15,15 +15,24 @@
 
       <link rel="preconnect" href="https://fonts.googleapis.com">
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
-      rel="stylesheet">
-      <link href="https://fonts.googleapis.com/css2?family=Bugaki&display=swap" rel="stylesheet">
       <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
       <title>Elle White - Software Engineer Portfolio</title>
       <!-- Main CSS File -->
-      <link rel="stylesheet" type="text/css" href="css/style.css?v=20261226">
+      <link rel="stylesheet" type="text/css" href="css/style.css?v=20261226d">
       <!-- Main Color File -->
       <link rel="stylesheet" type="text/css" href="css/skins/orange.css?v=20260216f">
+      <!-- Fetch JS modules in parallel instead of one import level at a time -->
+      <link rel="modulepreload" href="js/config.js">
+      <link rel="modulepreload" href="js/utils.js">
+      <link rel="modulepreload" href="js/logger.js">
+      <link rel="modulepreload" href="js/state-manager.js">
+      <link rel="modulepreload" href="js/performance-monitor.js">
+      <link rel="modulepreload" href="js/audio-manager.js">
+      <link rel="modulepreload" href="js/navigation-manager.js">
+      <link rel="modulepreload" href="js/ui-manager.js">
+      <link rel="modulepreload" href="js/gallery-manager.js">
+      <link rel="modulepreload" href="js/event-handlers.js">
+      <link rel="modulepreload" href="js/animations.js">
    </head>
    <body class="dark">
       <!-- Loader Starts -->
@@ -130,7 +139,7 @@
             <ul class="grid">
                <!-- Portfolio Single Item Starts -->
                <li class="item">
-                  <img src="/img/auto-cart/tile-shopping-dark.png" alt="Auto Cart project preview - shopping mode with list progress">
+                  <img src="/img/auto-cart/tile-shopping-dark.webp" loading="lazy" decoding="async" alt="Auto Cart project preview - shopping mode with list progress">
                   <div class="title">
                      <span>Auto Cart</span>
                   </div>
@@ -138,7 +147,7 @@
                <!-- Portfolio Single Item Ends -->
                <!-- Portfolio Single Item Starts -->
                <li class="item">
-                  <img src="/img/lwc-preview.png" alt="A Life Worth Celebrating project preview - event management platform">
+                  <img src="/img/lwc-preview.webp" loading="lazy" decoding="async" alt="A Life Worth Celebrating project preview - event management platform">
                   <div class="title">
                      <span>A Life Worth Celebrating</span>
                   </div>
@@ -187,20 +196,10 @@
                <div class="details" data-gallery>
                   <header class="heading">
                      <section class="gallery-stage" aria-label="Auto Cart screenshots">
-                        <div class="gallery-track">
-                           <button type="button" class="gallery-slide" data-caption="Weekly meal plan" aria-label="Enlarge: Weekly meal plan">
-                              <img src="/img/auto-cart/hero-meal-plan-dark.png" alt="Auto Cart weekly meal plan with recipes and assigned cooks for each day">
-                           </button>
-                           <button type="button" class="gallery-slide" data-caption="Recipe box and pantry list" aria-label="Enlarge: Recipe box and pantry list">
-                              <img src="/img/auto-cart/hero-recipes-dark.png" alt="Auto Cart recipe box, add-a-recipe form, and pantry list with a Send to Kroger cart button">
-                           </button>
-                           <button type="button" class="gallery-slide is-portrait" data-caption="Shopping mode on a phone" aria-label="Enlarge: Shopping mode on a phone">
-                              <img src="/img/auto-cart/phone-shopping-dark.png" alt="Auto Cart shopping mode on a phone, with 5 of 14 items checked off">
-                           </button>
-                           <button type="button" class="gallery-slide is-portrait" data-caption="Meal plan on a phone" aria-label="Enlarge: Meal plan on a phone">
-                              <img src="/img/auto-cart/phone-meal-plan-dark.png" alt="Auto Cart meal plan on a phone, showing Monday's meals">
-                           </button>
-                        </div>
+                        <img class="gallery-slide" src="/img/auto-cart/hero-meal-plan-dark.webp" loading="lazy" decoding="async" alt="Auto Cart weekly meal plan with recipes and assigned cooks for each day" data-caption="Weekly meal plan">
+                        <img class="gallery-slide" src="/img/auto-cart/hero-recipes-dark.webp" loading="lazy" decoding="async" alt="Auto Cart recipe box, add-a-recipe form, and pantry list with a Send to Kroger cart button" data-caption="Recipe box and pantry list" hidden>
+                        <img class="gallery-slide is-portrait" src="/img/auto-cart/phone-shopping-dark.webp" loading="lazy" decoding="async" alt="Auto Cart shopping mode on a phone, with 5 of 14 items checked off" data-caption="Shopping mode on a phone" hidden>
+                        <img class="gallery-slide is-portrait" src="/img/auto-cart/phone-meal-plan-dark.webp" loading="lazy" decoding="async" alt="Auto Cart meal plan on a phone, showing Monday's meals" data-caption="Meal plan on a phone" hidden>
                      </section>
                      <div>
                         <div>
@@ -212,10 +211,10 @@
                   <div class="gallery-controls">
                      <button type="button" class="gallery-prev" aria-label="Previous screenshot">&#8249;</button>
                      <div class="gallery-thumbs">
-                        <button type="button" class="gallery-thumb" aria-label="Show: Weekly meal plan"><img src="/img/auto-cart/hero-meal-plan-dark.png" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Recipe box and pantry list"><img src="/img/auto-cart/hero-recipes-dark.png" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Shopping mode on a phone"><img src="/img/auto-cart/phone-shopping-dark.png" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Meal plan on a phone"><img src="/img/auto-cart/phone-meal-plan-dark.png" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Weekly meal plan"><img src="/img/auto-cart/hero-meal-plan-dark.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Recipe box and pantry list"><img src="/img/auto-cart/hero-recipes-dark.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Shopping mode on a phone"><img src="/img/auto-cart/phone-shopping-dark.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Meal plan on a phone"><img src="/img/auto-cart/phone-meal-plan-dark.webp" loading="lazy" decoding="async" alt=""></button>
                      </div>
                      <button type="button" class="gallery-next" aria-label="Next screenshot">&#8250;</button>
                      <p class="gallery-caption" aria-live="polite">Weekly meal plan</p>
@@ -318,23 +317,11 @@
                <div class="details" data-gallery>
                   <header class="heading">
                      <section class="gallery-stage" aria-label="A Life Worth Celebrating screenshots">
-                        <div class="gallery-track">
-                           <button type="button" class="gallery-slide" data-caption="Home page" aria-label="Enlarge: Home page">
-                              <img src="/img/lwc/home.jpg" alt="A Life Worth Celebrating home page with the mission statement and an illustration of a person holding a rainbow flag">
-                           </button>
-                           <button type="button" class="gallery-slide" data-caption="Mission and values" aria-label="Enlarge: Mission and values">
-                              <img src="/img/lwc/about.jpg" alt="About page with the mission statement and cards for love, inclusion, and celebration">
-                           </button>
-                           <button type="button" class="gallery-slide" data-caption="Forms and links" aria-label="Enlarge: Forms and links">
-                              <img src="/img/lwc/resources.jpg" alt="Resources page with vendor, volunteer, nonprofit, and sponsor forms">
-                           </button>
-                           <button type="button" class="gallery-slide" data-caption="Newsletter signup" aria-label="Enlarge: Newsletter signup">
-                              <img src="/img/lwc/newsletter.jpg" alt="Newsletter signup form with name and email fields">
-                           </button>
-                           <button type="button" class="gallery-slide is-portrait" data-caption="Home page on a phone" aria-label="Enlarge: Home page on a phone">
-                              <img src="/img/lwc/phone-home.jpg" alt="A Life Worth Celebrating home page on a phone">
-                           </button>
-                        </div>
+                        <img class="gallery-slide" src="/img/lwc/home.webp" loading="lazy" decoding="async" alt="A Life Worth Celebrating home page with the mission statement and an illustration of a person holding a rainbow flag" data-caption="Home page">
+                        <img class="gallery-slide" src="/img/lwc/about.webp" loading="lazy" decoding="async" alt="About page with the mission statement and cards for love, inclusion, and celebration" data-caption="Mission and values" hidden>
+                        <img class="gallery-slide" src="/img/lwc/resources.webp" loading="lazy" decoding="async" alt="Resources page with vendor, volunteer, nonprofit, and sponsor forms" data-caption="Forms and links" hidden>
+                        <img class="gallery-slide" src="/img/lwc/newsletter.webp" loading="lazy" decoding="async" alt="Newsletter signup form with name and email fields" data-caption="Newsletter signup" hidden>
+                        <img class="gallery-slide is-portrait" src="/img/lwc/phone-home.webp" loading="lazy" decoding="async" alt="A Life Worth Celebrating home page on a phone" data-caption="Home page on a phone" hidden>
                      </section>
                      <div>
                         <div>
@@ -346,11 +333,11 @@
                   <div class="gallery-controls">
                      <button type="button" class="gallery-prev" aria-label="Previous screenshot">&#8249;</button>
                      <div class="gallery-thumbs">
-                        <button type="button" class="gallery-thumb" aria-label="Show: Home page"><img src="/img/lwc/home.jpg" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Mission and values"><img src="/img/lwc/about.jpg" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Forms and links"><img src="/img/lwc/resources.jpg" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Newsletter signup"><img src="/img/lwc/newsletter.jpg" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Home page on a phone"><img src="/img/lwc/phone-home.jpg" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Home page"><img src="/img/lwc/home.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Mission and values"><img src="/img/lwc/about.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Forms and links"><img src="/img/lwc/resources.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Newsletter signup"><img src="/img/lwc/newsletter.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Home page on a phone"><img src="/img/lwc/phone-home.webp" loading="lazy" decoding="async" alt=""></button>
                      </div>
                      <button type="button" class="gallery-next" aria-label="Next screenshot">&#8250;</button>
                      <p class="gallery-caption" aria-live="polite">Home page</p>
@@ -452,7 +439,7 @@
             <div class="content-container" id="contentcontainer">
                <!-- Photo Starts -->
                <div class="img-container">
-                 <img src="/img/selfie.jpg" alt="Elle White">
+                 <img src="/img/selfie.webp" loading="lazy" decoding="async" alt="Elle White">
                </div>
                <!-- Photo Ends -->
                <!-- Personal Informations Starts -->
@@ -526,15 +513,7 @@
          <div></div>
       </div>
       <!-- Animated Layers Ends -->
-      <!-- Full-size Screenshot Viewer -->
-      <dialog id="gallery-viewer" class="gallery-viewer" aria-label="Screenshot viewer">
-         <button type="button" class="viewer-close" aria-label="Close">&times;</button>
-         <button type="button" class="viewer-prev" aria-label="Previous screenshot">&#8249;</button>
-         <img class="viewer-image" alt="">
-         <button type="button" class="viewer-next" aria-label="Next screenshot">&#8250;</button>
-         <p class="viewer-caption" aria-live="polite"></p>
-      </dialog>
       <!-- Application JavaScript Modules -->
-      <script type="module" src="js/main.js?v=20261226"></script>
+      <script type="module" src="js/main.js?v=20261226d"></script>
    </body>
 </html>

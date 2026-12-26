@@ -46,7 +46,7 @@ class PortfolioApp {
       this.audioManager = new AudioManager();
       this.navigationManager = new NavigationManager(this.audioManager);
       this.uiManager = new UIManager(this.audioManager);
-      this.galleryManager = new GalleryManager(this.audioManager);
+      this.galleryManager = new GalleryManager();
       this.eventHandlerManager = new EventHandlerManager(
         this.audioManager,
         this.navigationManager,

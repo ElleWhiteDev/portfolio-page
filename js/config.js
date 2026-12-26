@@ -17,7 +17,6 @@ export const CONFIG = {
     ABOUT_CLOSE_DELAY: 400,
     ABOUT_CONTAINER_DELAY: 500,
     ABOUT_SCROLL_DELAY: 850,
-    GALLERY_SETTLE_DELAY: 100,
   },
 
   // Star animation settings
@@ -71,7 +70,6 @@ export const CONFIG = {
     CONTENT: '#content',
     CONTENT_CONTAINER: '#contentcontainer',
     GALLERY: '[data-gallery]',
-    GALLERY_VIEWER: '#gallery-viewer',
   },
 
   // CSS classes
