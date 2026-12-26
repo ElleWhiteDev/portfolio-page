@@ -1971,15 +1971,6 @@ body.dark {
 	display: none;
 }
 
-.gallery-slide.is-portrait {
-	object-fit: contain;
-}
-
-/* The hero grows for tall phone screenshots so they stay readable */
-.portfolio-items .details .gallery-stage.is-portrait {
-	height: min(640px, 75vh);
-}
-
 .gallery-controls {
 	display: flex;
 	flex-wrap: wrap;
@@ -1994,9 +1985,13 @@ body.dark {
 .gallery-thumbs {
 	display: flex;
 	gap: 10px;
+	/* Leave room for the arrows on either side */
+	max-width: calc(100% - 112px);
 }
 
 .gallery-thumb {
+	flex: 0 1 84px;
+	min-width: 0;
 	width: 84px;
 	height: 48px;
 	padding: 0;
@@ -2057,7 +2052,8 @@ body.dark {
 }
 
 .gallery-caption {
-	margin: 0 0 0 8px;
+	flex-basis: 100%;
+	margin: 0;
 	color: #efe2db;
 	font-size: 15px;
 }
@@ -3361,12 +3357,6 @@ body.dark {
 		-ms-hyphens: auto;
 	}
 
-	/* Leave room for the thumbnails below the hero */
-	.portfolio-items .details .gallery-stage.is-portrait {
-		height: clamp(300px, calc(100vh - 230px), 640px);
-		height: clamp(300px, calc(100svh - 230px), 640px);
-	}
-
 	.gallery-controls {
 		justify-content: center;
 		gap: 8px;
@@ -3379,6 +3369,7 @@ body.dark {
 	}
 
 	.gallery-thumbs {
+		max-width: 100%;
 		max-width: 100%;
 	}
 

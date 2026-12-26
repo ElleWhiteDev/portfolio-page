@@ -40,7 +40,6 @@ export class GalleryManager {
     if (!stage || slides.length === 0) return;
 
     const gallery = {
-      stage,
       slides,
       thumbs: Array.from(root.querySelectorAll('.gallery-thumb')),
       caption: root.querySelector('.gallery-caption'),
@@ -86,7 +85,7 @@ export class GalleryManager {
    * @param {number} target - Slide index, wrapped at both ends
    */
   show(gallery, target) {
-    const { stage, slides, thumbs, caption } = gallery;
+    const { slides, thumbs, caption } = gallery;
     const index = wrapIndex(target, slides.length);
 
     gallery.index = index;
@@ -96,7 +95,6 @@ export class GalleryManager {
     thumbs.forEach((thumb, i) => {
       thumb.setAttribute('aria-current', i === index ? 'true' : 'false');
     });
-    stage.classList.toggle('is-portrait', slides[index].classList.contains('is-portrait'));
     if (caption) caption.textContent = slides[index].dataset.caption;
   }
 }

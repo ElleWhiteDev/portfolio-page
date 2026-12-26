@@ -27,7 +27,7 @@ describe('GalleryManager', () => {
         <div class="gallery-stage">
           <img class="gallery-slide" data-caption="One">
           <img class="gallery-slide" data-caption="Two" hidden>
-          <img class="gallery-slide is-portrait" data-caption="Three" hidden>
+          <img class="gallery-slide" data-caption="Three" hidden>
         </div>
         <button class="gallery-prev"></button>
         <button class="gallery-thumb"></button>
@@ -56,11 +56,9 @@ describe('GalleryManager', () => {
     expect(visible()).toEqual(['Three']);
     expect($('.gallery-caption').textContent).toBe('Three');
     expect(thumbs[2].getAttribute('aria-current')).toBe('true');
-    expect($('.gallery-stage').classList.contains('is-portrait')).toBe(true);
 
     thumbs[1].click();
     expect(visible()).toEqual(['Two']);
-    expect($('.gallery-stage').classList.contains('is-portrait')).toBe(false);
   });
 
   it('moves with the arrows and loops around', () => {

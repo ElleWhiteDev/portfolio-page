@@ -18,21 +18,40 @@
       <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
       <title>Elle White - Software Engineer Portfolio</title>
       <!-- Main CSS File -->
-      <link rel="stylesheet" type="text/css" href="css/style.css?v=20261226d">
+      <link rel="stylesheet" type="text/css" href="css/style.css?v=20261226f">
       <!-- Main Color File -->
       <link rel="stylesheet" type="text/css" href="css/skins/orange.css?v=20260216f">
+      <!-- Version every JS module so browsers never mix old cached files with new ones.
+           To bust the cache, change the version here, on the preloads and on main.js. -->
+      <script type="importmap">
+      {
+         "imports": {
+            "./js/config.js": "./js/config.js?v=20261226f",
+            "./js/utils.js": "./js/utils.js?v=20261226f",
+            "./js/logger.js": "./js/logger.js?v=20261226f",
+            "./js/state-manager.js": "./js/state-manager.js?v=20261226f",
+            "./js/performance-monitor.js": "./js/performance-monitor.js?v=20261226f",
+            "./js/audio-manager.js": "./js/audio-manager.js?v=20261226f",
+            "./js/navigation-manager.js": "./js/navigation-manager.js?v=20261226f",
+            "./js/ui-manager.js": "./js/ui-manager.js?v=20261226f",
+            "./js/gallery-manager.js": "./js/gallery-manager.js?v=20261226f",
+            "./js/event-handlers.js": "./js/event-handlers.js?v=20261226f",
+            "./js/animations.js": "./js/animations.js?v=20261226f"
+         }
+      }
+      </script>
       <!-- Fetch JS modules in parallel instead of one import level at a time -->
-      <link rel="modulepreload" href="js/config.js">
-      <link rel="modulepreload" href="js/utils.js">
-      <link rel="modulepreload" href="js/logger.js">
-      <link rel="modulepreload" href="js/state-manager.js">
-      <link rel="modulepreload" href="js/performance-monitor.js">
-      <link rel="modulepreload" href="js/audio-manager.js">
-      <link rel="modulepreload" href="js/navigation-manager.js">
-      <link rel="modulepreload" href="js/ui-manager.js">
-      <link rel="modulepreload" href="js/gallery-manager.js">
-      <link rel="modulepreload" href="js/event-handlers.js">
-      <link rel="modulepreload" href="js/animations.js">
+      <link rel="modulepreload" href="js/config.js?v=20261226f">
+      <link rel="modulepreload" href="js/utils.js?v=20261226f">
+      <link rel="modulepreload" href="js/logger.js?v=20261226f">
+      <link rel="modulepreload" href="js/state-manager.js?v=20261226f">
+      <link rel="modulepreload" href="js/performance-monitor.js?v=20261226f">
+      <link rel="modulepreload" href="js/audio-manager.js?v=20261226f">
+      <link rel="modulepreload" href="js/navigation-manager.js?v=20261226f">
+      <link rel="modulepreload" href="js/ui-manager.js?v=20261226f">
+      <link rel="modulepreload" href="js/gallery-manager.js?v=20261226f">
+      <link rel="modulepreload" href="js/event-handlers.js?v=20261226f">
+      <link rel="modulepreload" href="js/animations.js?v=20261226f">
    </head>
    <body class="dark">
       <!-- Loader Starts -->
@@ -198,8 +217,7 @@
                      <section class="gallery-stage" aria-label="Auto Cart screenshots">
                         <img class="gallery-slide" src="/img/auto-cart/hero-meal-plan-dark.webp" loading="lazy" decoding="async" alt="Auto Cart weekly meal plan with recipes and assigned cooks for each day" data-caption="Weekly meal plan">
                         <img class="gallery-slide" src="/img/auto-cart/hero-recipes-dark.webp" loading="lazy" decoding="async" alt="Auto Cart recipe box, add-a-recipe form, and pantry list with a Send to Kroger cart button" data-caption="Recipe box and pantry list" hidden>
-                        <img class="gallery-slide is-portrait" src="/img/auto-cart/phone-shopping-dark.webp" loading="lazy" decoding="async" alt="Auto Cart shopping mode on a phone, with 5 of 14 items checked off" data-caption="Shopping mode on a phone" hidden>
-                        <img class="gallery-slide is-portrait" src="/img/auto-cart/phone-meal-plan-dark.webp" loading="lazy" decoding="async" alt="Auto Cart meal plan on a phone, showing Monday's meals" data-caption="Meal plan on a phone" hidden>
+                        <img class="gallery-slide" src="/img/auto-cart/phones-dark.webp" loading="lazy" decoding="async" alt="Two phones side by side showing Auto Cart shopping mode with 5 of 14 items checked off, and the weekly meal plan" data-caption="Shopping mode and meal plan on a phone" hidden>
                      </section>
                      <div>
                         <div>
@@ -213,8 +231,7 @@
                      <div class="gallery-thumbs">
                         <button type="button" class="gallery-thumb" aria-label="Show: Weekly meal plan"><img src="/img/auto-cart/hero-meal-plan-dark.webp" loading="lazy" decoding="async" alt=""></button>
                         <button type="button" class="gallery-thumb" aria-label="Show: Recipe box and pantry list"><img src="/img/auto-cart/hero-recipes-dark.webp" loading="lazy" decoding="async" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Shopping mode on a phone"><img src="/img/auto-cart/phone-shopping-dark.webp" loading="lazy" decoding="async" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Meal plan on a phone"><img src="/img/auto-cart/phone-meal-plan-dark.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Shopping mode and meal plan on a phone"><img src="/img/auto-cart/phones-dark.webp" loading="lazy" decoding="async" alt=""></button>
                      </div>
                      <button type="button" class="gallery-next" aria-label="Next screenshot">&#8250;</button>
                      <p class="gallery-caption" aria-live="polite">Weekly meal plan</p>
@@ -318,15 +335,16 @@
                   <header class="heading">
                      <section class="gallery-stage" aria-label="A Life Worth Celebrating screenshots">
                         <img class="gallery-slide" src="/img/lwc/home.webp" loading="lazy" decoding="async" alt="A Life Worth Celebrating home page with the mission statement and an illustration of a person holding a rainbow flag" data-caption="Home page">
-                        <img class="gallery-slide" src="/img/lwc/about.webp" loading="lazy" decoding="async" alt="About page with the mission statement and cards for love, inclusion, and celebration" data-caption="Mission and values" hidden>
+                        <img class="gallery-slide" src="/img/lwc/admin-content.webp" loading="lazy" decoding="async" alt="Admin panel form for editing the home page, with a page picker and hero text field" data-caption="Admin panel: page content editor" hidden>
+                        <img class="gallery-slide" src="/img/lwc/admin-events.webp" loading="lazy" decoding="async" alt="Admin panel events table with drag handles and buttons to edit, delete, and unpublish" data-caption="Admin panel: events (sample data)" hidden>
+                        <img class="gallery-slide" src="/img/lwc/admin-news.webp" loading="lazy" decoding="async" alt="Admin panel list of social media posts with drag handles and buttons to hide or show each one" data-caption="Admin panel: news feed (sample data)" hidden>
                         <img class="gallery-slide" src="/img/lwc/resources.webp" loading="lazy" decoding="async" alt="Resources page with vendor, volunteer, nonprofit, and sponsor forms" data-caption="Forms and links" hidden>
-                        <img class="gallery-slide" src="/img/lwc/newsletter.webp" loading="lazy" decoding="async" alt="Newsletter signup form with name and email fields" data-caption="Newsletter signup" hidden>
-                        <img class="gallery-slide is-portrait" src="/img/lwc/phone-home.webp" loading="lazy" decoding="async" alt="A Life Worth Celebrating home page on a phone" data-caption="Home page on a phone" hidden>
+                        <img class="gallery-slide" src="/img/lwc/phones.webp" loading="lazy" decoding="async" alt="Three phones side by side showing the home, About, and Resources pages" data-caption="Public site on a phone" hidden>
                      </section>
                      <div>
                         <div>
                            <h2 id="project-2-title">A Life Worth Celebrating</h2>
-                           <span class="project-type">Web Page</span>
+                           <span class="project-type">Website + CMS</span>
                         </div>
                      </div>
                   </header>
@@ -334,42 +352,43 @@
                      <button type="button" class="gallery-prev" aria-label="Previous screenshot">&#8249;</button>
                      <div class="gallery-thumbs">
                         <button type="button" class="gallery-thumb" aria-label="Show: Home page"><img src="/img/lwc/home.webp" loading="lazy" decoding="async" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Mission and values"><img src="/img/lwc/about.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Admin panel: page content editor"><img src="/img/lwc/admin-content.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Admin panel: events (sample data)"><img src="/img/lwc/admin-events.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Admin panel: news feed (sample data)"><img src="/img/lwc/admin-news.webp" loading="lazy" decoding="async" alt=""></button>
                         <button type="button" class="gallery-thumb" aria-label="Show: Forms and links"><img src="/img/lwc/resources.webp" loading="lazy" decoding="async" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Newsletter signup"><img src="/img/lwc/newsletter.webp" loading="lazy" decoding="async" alt=""></button>
-                        <button type="button" class="gallery-thumb" aria-label="Show: Home page on a phone"><img src="/img/lwc/phone-home.webp" loading="lazy" decoding="async" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Public site on a phone"><img src="/img/lwc/phones.webp" loading="lazy" decoding="async" alt=""></button>
                      </div>
                      <button type="button" class="gallery-next" aria-label="Next screenshot">&#8250;</button>
                      <p class="gallery-caption" aria-live="polite">Home page</p>
                   </div>
                   <div class="content">
-<p class="project-description">Welcome to the LWC platform! A modern web application designed for seamless event management, newsletter distribution, and community engagement. LWC empowers users to manage content, events, and communications efficiently, all within a secure and intuitive environment.</p>
-<ul class="features-list" aria-label="Project features">
-    <li>
-        <strong>User Experience</strong>
-        <span>Effortless user authentication, content management, and event coordination, with a responsive interface for both admins and members.</span>
-    </li>
-    <li>
-        <strong>Backend Operations</strong>
-        <span>Built with Node.js and Express, leveraging robust RESTful APIs and efficient data handling for real-time updates and smooth interactions.</span>
-    </li>
-    <li>
-        <strong>Password Security</strong>
-        <span>Implements secure authentication and password management to ensure user data privacy and protection.</span>
-    </li>
-    <li>
-        <strong>User Authorization</strong>
-        <span>Comprehensive access control and middleware to safeguard sensitive operations and maintain data integrity.</span>
-    </li>
-    <li>
-        <strong>Enhanced Usability</strong>
-        <span>Features custom error handling, optimized asset delivery, and a streamlined admin dashboard for an uninterrupted workflow.</span>
-    </li>
-    <li>
-        <strong>Tech Stack</strong>
-        <span>Frontend: React, Vite, CSS | Backend: Node.js, Express | Database: PostgreSQL | Hosting: Heroku.</span>
-    </li>
-</ul>
+                     <p class="project-description">A website and custom content management system for a Kentucky nonprofit that supports the LGBTQ+ community. Behind the public site is an admin panel where staff update pages, events, news, and board members without touching code.</p>
+                     <ul class="features-list" aria-label="Project features">
+                        <li>
+                           <strong>Content Management</strong>
+                           <span>Edit text, photos, and links on the Home, About, and Resources pages through simple forms, along with the logo, contact email, and social and donation links.</span>
+                        </li>
+                        <li>
+                           <strong>Event Management</strong>
+                           <span>Create events with photo galleries, save them as drafts, publish when ready, and drag them into the order visitors see.</span>
+                        </li>
+                        <li>
+                           <strong>Social News Feed</strong>
+                           <span>Pulls in posts from connected social accounts, with support for Facebook, Instagram, X, and TikTok. Staff can reorder posts or hide them from the home page.</span>
+                        </li>
+                        <li>
+                           <strong>Newsletter Tools</strong>
+                           <span>Visitors sign up on the home page and can unsubscribe from a link. Admins manage the subscriber list and export everyone, or only new signups, to CSV.</span>
+                        </li>
+                        <li>
+                           <strong>Accounts and Audit Log</strong>
+                           <span>Staff and admin roles see different sections of the panel, new users set their own password by email, and an audit log shows who changed what and when.</span>
+                        </li>
+                        <li>
+                           <strong>Tech Stack</strong>
+                           <span>React, React Router, Vite, and dnd kit; Node.js and Express with JWT cookie sessions and bcrypt; PostgreSQL, AWS S3 for images, and SendGrid for email; deployed on Heroku.</span>
+                        </li>
+                     </ul>
                      <nav class="project-links" aria-label="Project links">
                      <a href="https://a-life-worth-celebrating-cdbfc4980cb4.herokuapp.com/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
                         <div>
@@ -514,6 +533,6 @@
       </div>
       <!-- Animated Layers Ends -->
       <!-- Application JavaScript Modules -->
-      <script type="module" src="js/main.js?v=20261226d"></script>
+      <script type="module" src="js/main.js?v=20261226f"></script>
    </body>
 </html>
