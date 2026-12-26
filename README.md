@@ -44,6 +44,7 @@ portfolio-page/
 │   ├── audio-manager.js   # Audio playback management
 │   ├── navigation-manager.js  # Page navigation logic
 │   ├── ui-manager.js      # UI interactions
+│   ├── gallery-manager.js # Project screenshot galleries
 │   ├── event-handlers.js  # Event listener setup
 │   ├── animations.js      # Visual effects
 │   └── custom.js          # Legacy fallback (deprecated)
@@ -85,7 +86,7 @@ This project follows professional software engineering practices:
 - **Naming Conventions**: Clear, descriptive variable and function names
 - **DRY Principle**: Reusable utility functions and configuration
 - **Performance**: Optimized animations and resource loading
-- **Testing**: Comprehensive unit tests with 69 test cases
+- **Testing**: Comprehensive unit tests with 74 test cases
 - **CI/CD**: Automated testing and deployment pipeline
 - **Code Quality**: ESLint and Prettier for consistent code style
 
@@ -188,7 +189,7 @@ npm run test:coverage # Coverage report
 ```
 
 ### Test Coverage
-- **69 test cases** across 4 test suites
+- **74 test cases** across 5 test suites
 - **100% coverage** of core modules (utils, logger, state-manager, performance-monitor)
 - **Automated CI/CD** with GitHub Actions
 

@@ -11,6 +11,7 @@
 import { AudioManager } from './audio-manager.js';
 import { NavigationManager } from './navigation-manager.js';
 import { UIManager } from './ui-manager.js';
+import { GalleryManager } from './gallery-manager.js';
 import { EventHandlerManager } from './event-handlers.js';
 import { StarAnimationManager, Portfolio3DAnimationManager } from './animations.js';
 import { logger } from './logger.js';
@@ -25,6 +26,7 @@ class PortfolioApp {
     this.audioManager = null;
     this.navigationManager = null;
     this.uiManager = null;
+    this.galleryManager = null;
     this.eventHandlerManager = null;
     this.starAnimationManager = null;
     this.portfolio3DAnimationManager = null;
@@ -44,6 +46,7 @@ class PortfolioApp {
       this.audioManager = new AudioManager();
       this.navigationManager = new NavigationManager(this.audioManager);
       this.uiManager = new UIManager(this.audioManager);
+      this.galleryManager = new GalleryManager(this.audioManager);
       this.eventHandlerManager = new EventHandlerManager(
         this.audioManager,
         this.navigationManager,
@@ -82,6 +85,7 @@ class PortfolioApp {
     logger.debug('Setting up UI components');
     this.uiManager.initializeLoader();
     this.uiManager.initializeSoundToggle();
+    this.galleryManager.initialize();
     this.initializePortfolioButton();
   }
 

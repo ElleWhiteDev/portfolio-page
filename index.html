@@ -21,7 +21,7 @@
       <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
       <title>Elle White - Software Engineer Portfolio</title>
       <!-- Main CSS File -->
-      <link rel="stylesheet" type="text/css" href="css/style.css?v=20260216f">
+      <link rel="stylesheet" type="text/css" href="css/style.css?v=20261226">
       <!-- Main Color File -->
       <link rel="stylesheet" type="text/css" href="css/skins/orange.css?v=20260216f">
    </head>
@@ -184,9 +184,24 @@
             <!-- Back Portfolio Ends -->
             <div>
                <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
+               <div class="details" data-gallery>
                   <header class="heading">
-                     <img src="/img/auto-cart/hero-meal-plan-dark.png" alt="Auto Cart weekly meal plan with recipes and assigned cooks for each day">
+                     <section class="gallery-stage" aria-label="Auto Cart screenshots">
+                        <div class="gallery-track">
+                           <button type="button" class="gallery-slide" data-caption="Weekly meal plan" aria-label="Enlarge: Weekly meal plan">
+                              <img src="/img/auto-cart/hero-meal-plan-dark.png" alt="Auto Cart weekly meal plan with recipes and assigned cooks for each day">
+                           </button>
+                           <button type="button" class="gallery-slide" data-caption="Recipe box and pantry list" aria-label="Enlarge: Recipe box and pantry list">
+                              <img src="/img/auto-cart/hero-recipes-dark.png" alt="Auto Cart recipe box, add-a-recipe form, and pantry list with a Send to Kroger cart button">
+                           </button>
+                           <button type="button" class="gallery-slide is-portrait" data-caption="Shopping mode on a phone" aria-label="Enlarge: Shopping mode on a phone">
+                              <img src="/img/auto-cart/phone-shopping-dark.png" alt="Auto Cart shopping mode on a phone, with 5 of 14 items checked off">
+                           </button>
+                           <button type="button" class="gallery-slide is-portrait" data-caption="Meal plan on a phone" aria-label="Enlarge: Meal plan on a phone">
+                              <img src="/img/auto-cart/phone-meal-plan-dark.png" alt="Auto Cart meal plan on a phone, showing Monday's meals">
+                           </button>
+                        </div>
+                     </section>
                      <div>
                         <div>
                            <h2 id="project-1-title">Auto Cart</h2>
@@ -194,31 +209,42 @@
                         </div>
                      </div>
                   </header>
+                  <div class="gallery-controls">
+                     <button type="button" class="gallery-prev" aria-label="Previous screenshot">&#8249;</button>
+                     <div class="gallery-thumbs">
+                        <button type="button" class="gallery-thumb" aria-label="Show: Weekly meal plan"><img src="/img/auto-cart/hero-meal-plan-dark.png" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Recipe box and pantry list"><img src="/img/auto-cart/hero-recipes-dark.png" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Shopping mode on a phone"><img src="/img/auto-cart/phone-shopping-dark.png" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Meal plan on a phone"><img src="/img/auto-cart/phone-meal-plan-dark.png" alt=""></button>
+                     </div>
+                     <button type="button" class="gallery-next" aria-label="Next screenshot">&#8250;</button>
+                     <p class="gallery-caption" aria-live="polite">Weekly meal plan</p>
+                  </div>
                   <div class="content">
                      <p class="project-description">Auto Cart keeps a household's recipes, meal plan, and grocery list in one place. Import a recipe from a link, plan the week together, and turn it into one combined list to send to a Kroger cart or check off in the store.</p>
                      <ul class="features-list" aria-label="Project features">
                         <li>
-                           <strong>Household Collaboration:</strong>
+                           <strong>Household Collaboration</strong>
                            <span>Share recipes, meal plans, and pantry lists, with email invitations and owner/member roles. One account can belong to several households.</span>
                         </li>
                         <li>
-                           <strong>AI Recipe Import:</strong>
+                           <strong>AI Recipe Import</strong>
                            <span>Paste a link or a block of ingredients, and Claude parses the quantities and units and combines duplicates across recipes.</span>
                         </li>
                         <li>
-                           <strong>Flexible Meal Planning:</strong>
+                           <strong>Flexible Meal Planning</strong>
                            <span>Drag meals between days, assign one or more cooks, and find saved recipes that reuse the week's ingredients. Cook alerts, daily summaries, and weekly reminders go out by email.</span>
                         </li>
                         <li>
-                           <strong>Smart Shopping Lists:</strong>
+                           <strong>Smart Shopping Lists</strong>
                            <span>Edit items inline, email the list to anyone, or use the touch-friendly shopping mode, which syncs across phones every few seconds.</span>
                         </li>
                         <li>
-                           <strong>Kroger and Alexa:</strong>
+                           <strong>Kroger and Alexa</strong>
                            <span>Choose matching products at a local store and send them to a Kroger cart, or ask Alexa to add items and read the list aloud.</span>
                         </li>
                         <li>
-                           <strong>Tech Stack:</strong>
+                           <strong>Tech Stack</strong>
                            <span>Python, Flask, HTML, CSS, JavaScript, PostgreSQL, SQLAlchemy, Anthropic Claude, Kroger APIs, Alexa Skills Kit, and Flask-Mail; deployed on Heroku with Gunicorn.</span>
                         </li>
                      </ul>
@@ -289,9 +315,27 @@
             <!-- Back Portfolio Ends -->
             <div>
                <!-- Portfolio Single Item Details Starts -->
-               <div class="details">
+               <div class="details" data-gallery>
                   <header class="heading">
-                     <img src="/img/lwc.png" alt="A Life Worth Celebrating application logo">
+                     <section class="gallery-stage" aria-label="A Life Worth Celebrating screenshots">
+                        <div class="gallery-track">
+                           <button type="button" class="gallery-slide" data-caption="Home page" aria-label="Enlarge: Home page">
+                              <img src="/img/lwc/home.jpg" alt="A Life Worth Celebrating home page with the mission statement and an illustration of a person holding a rainbow flag">
+                           </button>
+                           <button type="button" class="gallery-slide" data-caption="Mission and values" aria-label="Enlarge: Mission and values">
+                              <img src="/img/lwc/about.jpg" alt="About page with the mission statement and cards for love, inclusion, and celebration">
+                           </button>
+                           <button type="button" class="gallery-slide" data-caption="Forms and links" aria-label="Enlarge: Forms and links">
+                              <img src="/img/lwc/resources.jpg" alt="Resources page with vendor, volunteer, nonprofit, and sponsor forms">
+                           </button>
+                           <button type="button" class="gallery-slide" data-caption="Newsletter signup" aria-label="Enlarge: Newsletter signup">
+                              <img src="/img/lwc/newsletter.jpg" alt="Newsletter signup form with name and email fields">
+                           </button>
+                           <button type="button" class="gallery-slide is-portrait" data-caption="Home page on a phone" aria-label="Enlarge: Home page on a phone">
+                              <img src="/img/lwc/phone-home.jpg" alt="A Life Worth Celebrating home page on a phone">
+                           </button>
+                        </div>
+                     </section>
                      <div>
                         <div>
                            <h2 id="project-2-title">A Life Worth Celebrating</h2>
@@ -299,31 +343,43 @@
                         </div>
                      </div>
                   </header>
+                  <div class="gallery-controls">
+                     <button type="button" class="gallery-prev" aria-label="Previous screenshot">&#8249;</button>
+                     <div class="gallery-thumbs">
+                        <button type="button" class="gallery-thumb" aria-label="Show: Home page"><img src="/img/lwc/home.jpg" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Mission and values"><img src="/img/lwc/about.jpg" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Forms and links"><img src="/img/lwc/resources.jpg" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Newsletter signup"><img src="/img/lwc/newsletter.jpg" alt=""></button>
+                        <button type="button" class="gallery-thumb" aria-label="Show: Home page on a phone"><img src="/img/lwc/phone-home.jpg" alt=""></button>
+                     </div>
+                     <button type="button" class="gallery-next" aria-label="Next screenshot">&#8250;</button>
+                     <p class="gallery-caption" aria-live="polite">Home page</p>
+                  </div>
                   <div class="content">
 <p class="project-description">Welcome to the LWC platform! A modern web application designed for seamless event management, newsletter distribution, and community engagement. LWC empowers users to manage content, events, and communications efficiently, all within a secure and intuitive environment.</p>
 <ul class="features-list" aria-label="Project features">
     <li>
-        <strong>User Experience:</strong>
+        <strong>User Experience</strong>
         <span>Effortless user authentication, content management, and event coordination, with a responsive interface for both admins and members.</span>
     </li>
     <li>
-        <strong>Backend Operations:</strong>
+        <strong>Backend Operations</strong>
         <span>Built with Node.js and Express, leveraging robust RESTful APIs and efficient data handling for real-time updates and smooth interactions.</span>
     </li>
     <li>
-        <strong>Password Security:</strong>
+        <strong>Password Security</strong>
         <span>Implements secure authentication and password management to ensure user data privacy and protection.</span>
     </li>
     <li>
-        <strong>User Authorization:</strong>
+        <strong>User Authorization</strong>
         <span>Comprehensive access control and middleware to safeguard sensitive operations and maintain data integrity.</span>
     </li>
     <li>
-        <strong>Enhanced Usability:</strong>
+        <strong>Enhanced Usability</strong>
         <span>Features custom error handling, optimized asset delivery, and a streamlined admin dashboard for an uninterrupted workflow.</span>
     </li>
     <li>
-        <strong>Tech Stack:</strong>
+        <strong>Tech Stack</strong>
         <span>Frontend: React, Vite, CSS | Backend: Node.js, Express | Database: PostgreSQL | Hosting: Heroku.</span>
     </li>
 </ul>
@@ -470,7 +526,15 @@
          <div></div>
       </div>
       <!-- Animated Layers Ends -->
+      <!-- Full-size Screenshot Viewer -->
+      <dialog id="gallery-viewer" class="gallery-viewer" aria-label="Screenshot viewer">
+         <button type="button" class="viewer-close" aria-label="Close">&times;</button>
+         <button type="button" class="viewer-prev" aria-label="Previous screenshot">&#8249;</button>
+         <img class="viewer-image" alt="">
+         <button type="button" class="viewer-next" aria-label="Next screenshot">&#8250;</button>
+         <p class="viewer-caption" aria-live="polite"></p>
+      </dialog>
       <!-- Application JavaScript Modules -->
-      <script type="module" src="js/main.js?v=20260215"></script>
+      <script type="module" src="js/main.js?v=20261226"></script>
    </body>
 </html>
